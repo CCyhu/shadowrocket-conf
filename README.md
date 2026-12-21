@@ -36,3 +36,5 @@ https://cdn.jsdelivr.net/gh/CCyhu/shadowrocket-conf@main/shadowrocket.conf
 ```
 
 配置里已经把 `githubusercontent.com` 写成了走代理，所以挂着节点的时候，远程规则集更新不受影响。
+
+IPv6 是打开的，但没设首选。国内直连能吃到 v6 线路，代理那边仍优先 IPv4，免得不支持 v6 出口的节点被 AAAA 记录拖住。局域网的 v6 私有地址在隧道外，不进规则。
