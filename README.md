@@ -28,3 +28,11 @@ https://raw.githubusercontent.com/CCyhu/shadowrocket-conf/main/shadowrocket.conf
 国内站是直连的，所以它看得到你的真实 IP，这没法避免——想要国内快就得直连。不漏的是国外那侧：国外站看到节点出口，DNS 也在节点那边解析。
 
 少数「域名不在表里、服务器却在国内」的站会走代理，这是拿覆盖率换不绕路。哪个 App 还卡，把它的域名补进 `[Rule]` 第 3 段就行。
+
+`raw.githubusercontent.com` 在国内直连经常打不开。导入的时候如果没挂节点、下载失败，用这个 CDN 镜像，内容一样：
+
+```
+https://cdn.jsdelivr.net/gh/CCyhu/shadowrocket-conf@main/shadowrocket.conf
+```
+
+配置里已经把 `githubusercontent.com` 写成了走代理，所以挂着节点的时候，远程规则集更新不受影响。
